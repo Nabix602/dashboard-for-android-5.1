@@ -34,7 +34,7 @@ Horloge, date, météo, lever et coucher du soleil, citations, actualités, morc
 - Pour la configuration depuis le terminal : `git` et `python3`.
 - Facultatif : un compte [Last.fm](https://www.last.fm) et une clé API, pour afficher Spotify.
 
-> Ce dépôt est ta version personnelle, avec tes clés Last.fm dans `script.js`. La version publique à partager est [dashboard-for-android-5.5](https://github.com/Nabix602/dashboard-for-android-5.5). Ne publie jamais ce dépôt tant que tes clés y sont.
+> Ce dépôt est ta version personnelle. La lecture Spotify (Last.fm) est désactivée depuis décembre 2026 : Last.fm exige désormais un abonnement Pro pour son API, le dashboard affiche donc les citations. La version publique à partager est [dashboard-for-android-5.5](https://github.com/Nabix602/dashboard-for-android-5.5). Ne publie jamais ce dépôt tant que tes clés y sont.
 
 ## Installation depuis le terminal
 

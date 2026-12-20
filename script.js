@@ -1,18 +1,12 @@
 (function () {
   'use strict';
 
-  // Fill both values to enable the Spotify card through Last.fm
-  // (free Last.fm account, Spotify connected in Last.fm Settings > Applications).
-  // Leave empty: the dashboard simply shows quotes.
+  // Spotify (via Last.fm) is switched off: Last.fm now requires a Pro subscription for its API.
+  // Left empty on purpose: the dashboard simply shows the quotes.
   var CONFIG = {
-    lastfmApiKey: 'ed3fbf6769fe8f50b8b688be7da068b7',
-    lastfmUser: 'Nabixxxx'
+    lastfmApiKey: '',
+    lastfmUser: ''
   };
-  // Keys entered in the browser assistant take over when they exist.
-  if (window.DASH_CFG && window.DASH_CFG.key && window.DASH_CFG.user) {
-    CONFIG.lastfmApiKey = window.DASH_CFG.key;
-    CONFIG.lastfmUser = window.DASH_CFG.user;
-  }
 
   var DAYS = ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'];
   var MONTHS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
